@@ -1,52 +1,94 @@
-# Flower shop 
-![LandingPage](./images/landing-page.png)
 
-Đây là dự án về cửa hàng hoa thuộc học phần PRJ302, Kỳ Summer 2026. 
-## Tính năng chính
+# Flower Shop - E-commerce & Management System
 
-- **Xác thực & Phân quyền**: Đăng ký, đăng nhập bảo mật với mật khẩu mã hóa SHA-256, cùng cơ chế phân quyền 3 vai trò (Admin, Employee, Customer) qua Servlet Filter.
-- **Khách hàng & Khách vãng lai**:
-  - Tìm kiếm, lọc sản phẩm theo danh mục và giá; xem chi tiết hoa kèm thanh trượt gợi ý.
-  - Quản lý giỏ hàng tương tác (AJAX), đặt hàng chọn ngày giờ giao và hỗ trợ thanh toán COD, VietQR hoặc MoMo.
-  - Theo dõi lịch sử đơn hàng và quản lý hồ sơ cá nhân.
-- **Nhân viên cửa hàng**: Tiếp nhận và cập nhật trạng thái đơn hàng, hỗ trợ hủy đơn kèm tự động hoàn tồn kho.
-- **Quản trị viên**: Xem dashboard thống kê tổng quan (doanh thu, sản phẩm, tài khoản) và quản trị toàn bộ dữ liệu hệ thống (CRUD).
-- **Công cụ tự động hóa**: Script Python (`compare_and_insert.py`) thu thập dữ liệu hoa tự động từ trang nguồn.
+## Project Overview
 
-## Công nghệ 
-#### Front-End
-- HTML5
-- CSS
-- Bootstrap
+Flower Shop is a full-stack web application developed
+as an academic project to support online flower shopping,
+order management, inventory management, and sales analytics.
 
-#### Back-End
-- Tomcat 10
-- JST, JSTL + EL
-- JDBC
+The system provides a customer-facing shopping platform
+and an administrative interface for managing business
+operations.
 
-#### Hệ thống quản lý Database
-- MS SQL
-## Hướng dẫn Chạy Liveserver
+## Key Features
 
-### Bằng Docker Compose
-Khởi chạy hệ thống bằng câu lệnh sau:
-```bash
-docker compose up -d --build
-```
-Sau khi quá trình hoàn tất, bạn có thể truy cập hệ thống tại địa chỉ [http://localhost:8067](http://localhost:8067).
+### Customer Features
 
-### Bằng Netbeans
-1. Khởi tạo cơ sở dữ liệu bằng cách chạy script `./recreate-db.bat`.
-2. Mở dự án trong Netbeans, sau đó nhấn nút **Run** (biểu tượng play màu xanh trên thanh công cụ) để bắt đầu chạy ứng dụng.
+- Product browsing, searching, and filtering
+- Shopping cart management
+- COD and QR payment options
+- Order placement and tracking
+- User authentication
 
-## Demo
-### Danh mục
-![flower-catalog](./images/flower-catalog.png)
-### Chi tiết Hoa
-![flower-detail](./images/flower-detail.png)
-### Lịch sử mua hàng
-![order-history](./images/order-history.png)
-### Giao diện Admin
-![admin-dashboard](./images/admin-dashboard.png)
-### Quản lý đơn hàng
-![manage-order](./images/manage-order.png)
+### Administration Features
+
+- Product and inventory management
+- Order management
+- Role-based access control
+- User management
+- Activity logging
+- Revenue analytics dashboard
+
+## Technical Highlights
+
+- Implemented MVC architecture using Java Servlet and JSP.
+- Designed a relational database using Microsoft SQL Server.
+- Implemented transactional order processing, inventory
+  updates, and rollback handling.
+- Developed authentication with password hashing
+  and role-based authorization.
+- Automated product data collection using Python.
+- Built revenue visualization dashboards with Chart.js.
+- Containerized the application using Docker Compose.
+
+## Technology Stack
+
+| Category | Technologies |
+|---|---|
+| Backend | Java, Servlet, JSP, JDBC |
+| Frontend | HTML, CSS, JavaScript, Bootstrap |
+| Database | Microsoft SQL Server |
+| Data Collection | Python, BeautifulSoup |
+| Visualization | Chart.js |
+| Deployment | Docker, Docker Compose |
+| Web Server | Apache Tomcat |
+| Version Control | Git, GitHub |
+
+## System Architecture
+
+Architecture diagram will be added here.
+
+## Database Design
+
+Entity Relationship Diagram (ERD) will be added here.
+
+## Screenshots
+
+Application screenshots will be added here.
+
+## Installation and Setup
+
+Detailed installation instructions will be added
+based on the project configuration.
+
+## Learning Outcomes
+
+- Relational database design and SQL
+- Database transaction management
+- Automated data collection
+- Backend application development
+- Business intelligence and data visualization
+- Application containerization
+
+## Project Type
+
+Academic Project - Summer 2026
+
+## Author
+
+Truong Anh Vu
+
+FPT University - Information Systems
+
+Aspiring Data Engineer
